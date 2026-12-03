@@ -5,4 +5,4 @@
 - Validation of INN (organization and individual), OGRN, OGRNIP, KPP, SNILS and BIK.
 - Settlement and correspondent accounts checked against the BIK from another field.
 - Rule objects and string rules with Russian and English messages.
-- Laravel 11, 12 and 13, PHP 8.2 and newer.
+- Laravel 12 and 13, PHP 8.2 and newer.

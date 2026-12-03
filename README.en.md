@@ -23,7 +23,7 @@ an invoice.
 | Settlement account | `settlement_account:bik_field` | `new SettlementAccount('bik_field')` | 20 digits, account key with the BIK |
 | Correspondent account | `correspondent_account:bik_field` | `new CorrespondentAccount('bik_field')` | 20 digits starting with 301, key with the BIK |
 
-Supports Laravel 11, 12 and 13 on PHP 8.2 or newer.
+Supports Laravel 12 and 13 on PHP 8.2 or newer.
 
 ## Installation
 
