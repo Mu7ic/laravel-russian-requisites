@@ -2,7 +2,7 @@
 
 [![Tests](https://github.com/Mu7ic/laravel-russian-requisites/actions/workflows/tests.yml/badge.svg)](https://github.com/Mu7ic/laravel-russian-requisites/actions/workflows/tests.yml)
 [![Latest version](https://img.shields.io/packagist/v/mu7ic/laravel-russian-requisites.svg)](https://packagist.org/packages/mu7ic/laravel-russian-requisites)
-[![License](https://img.shields.io/packagist/l/mu7ic/laravel-russian-requisites.svg)](LICENSE)
+[![License](https://img.shields.io/github/license/Mu7ic/laravel-russian-requisites)](LICENSE)
 
 [English version](README.en.md)
 
