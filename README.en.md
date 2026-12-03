@@ -25,6 +25,20 @@ an invoice.
 
 Supports Laravel 12 and 13 on PHP 8.2 or newer.
 
+## How it differs from other packages
+
+- **All common identifiers in one package.** INN, OGRN, OGRNIP, KPP, SNILS, BIK and both kinds of
+  bank accounts, without a separate dependency for each number.
+- **Accounts are checked with the BIK.** The key of a settlement or correspondent account is
+  calculated with the BIK from another form field, nested ones included: `settlement_account:bank.bik`.
+- **Current Laravel versions.** Laravel 12 and 13 are supported and tested on every PHP and
+  Laravel combination in CI.
+- **Easy to use.** String rules, rule objects and static methods for checks outside the validator.
+  Error messages in Russian and English.
+- **No external requests.** Everything is calculated locally from the check digit algorithms, with
+  no API or reference data.
+- **Tested code.** 58 tests, PHPStan at the max level and Pint in CI.
+
 ## Installation
 
 ```bash
